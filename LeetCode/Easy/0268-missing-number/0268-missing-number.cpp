@@ -1,11 +1,8 @@
 class Solution {
 public:
     int missingNumber(vector<int>& nums) {
-        set<int> st(nums.begin(),nums.end());
-        for(int i=0;i<=nums.size();i++){
-            if (!st.contains(i))  return i;
-        }
-
-        return 0;
+        int sum=accumulate(nums.begin(),nums.end(),0);
+        int n=nums.size()+1;
+        return n*(n-1)/2 - sum;
     }
 };
