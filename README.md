@@ -9,6 +9,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0027-remove-element/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0169-majority-element](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0268-missing-number/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0485-max-consecutive-ones/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/1929-concatenation-of-array/) | Easy |
@@ -27,6 +28,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0001-two-sum/) | Easy |
+| [0169-majority-element](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0268-missing-number/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -44,5 +46,18 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0268-missing-number/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0169-majority-element/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0169-majority-element/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
