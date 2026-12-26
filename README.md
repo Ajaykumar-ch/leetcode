@@ -13,6 +13,7 @@
 | [0268-missing-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0268-missing-number/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0485-max-consecutive-ones/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/1929-concatenation-of-array/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -30,6 +31,7 @@
 | [0001-two-sum](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0001-two-sum/) | Easy |
 | [0169-majority-element](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0268-missing-number/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -40,6 +42,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1929-concatenation-of-array](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/1929-concatenation-of-array/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -49,6 +52,7 @@
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0268-missing-number/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
