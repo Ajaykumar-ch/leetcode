@@ -38,11 +38,13 @@
 | [0007-reverse-integer](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Medium/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0009-palindrome-number/) | Easy |
 | [0268-missing-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0268-missing-number/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1929-concatenation-of-array](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/1929-concatenation-of-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -65,4 +67,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0169-majority-element/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3894-traffic-signal-color](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 <!---LeetCode Topics End-->
