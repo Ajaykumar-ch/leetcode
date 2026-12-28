@@ -38,6 +38,7 @@
 | [0007-reverse-integer](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Medium/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0009-palindrome-number/) | Easy |
 | [0268-missing-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0268-missing-number/) | Easy |
+| [0507-perfect-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0507-perfect-number/) | Easy |
 | [3894-traffic-signal-color](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
