@@ -89,4 +89,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0509-fibonacci-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
