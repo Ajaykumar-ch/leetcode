@@ -41,6 +41,7 @@
 | [0009-palindrome-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0009-palindrome-number/) | Easy |
 | [0268-missing-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0268-missing-number/) | Easy |
 | [0507-perfect-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0507-perfect-number/) | Easy |
+| [0509-fibonacci-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
 | [3894-traffic-signal-color](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -76,4 +77,16 @@
 | [0125-valid-palindrome](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0344-reverse-string/) | Easy |
 | [3894-traffic-signal-color](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/Ajaykumar-ch/leetcode/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
